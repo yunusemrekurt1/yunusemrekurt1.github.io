@@ -1,6 +1,7 @@
 google.com, pub-3040281360147643, DIRECT, f08c47fec0942fa0
 unity.com, 13481449, DIRECT, 96cabb5fbdde37a7
 vungle.com, 6b1359b3379020c8399f84dd, DIRECT, c107d686becd2d77
+ironsrc.com, 707783, DIRECT
 adwmg.com, 159512, RESELLER, c9688a22012618e7
 appads.in, 106246, RESELLER
 appnexus.com, 11826, RESELLER, f5ab79cb980f11d1
